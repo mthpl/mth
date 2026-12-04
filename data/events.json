@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-04T16:14:31.471764Z",
+  "updated": "2026-12-04T23:24:09.160385Z",
   "events": [
+    {
+      "title": "Pomorskie - MOTO MIKOŁAJE CHEŁMNO 2026",
+      "region": "Kujawsko",
+      "description": "Chełmno – 5 grudnia 2026\n https://gdzienazlot.pl/kujawsko-pomorskie/moto-mikolaje-chelmno-2026/?utm_source=motohub",
+      "image": "",
+      "date": "2026-12-04T18:06:20.767000+00:00"
+    },
     {
       "title": "MOTO MIKOŁAJE 2026",
       "region": "Lubelskie",
       "description": "Biała Podlaska – 6 grudnia 2026\n https://gdzienazlot.pl/lubelskie/moto-mikolaje-2026-biala-podlaska/?utm_source=motohub",
       "image": "https://gdzienazlot.pl/wp-content/uploads/2026/12/file_541.jpg",
       "date": "2026-12-03T20:08:11.003000+00:00"
-    },
-    {
-      "title": "MOTO MIKOŁAJ 2026",
-      "region": "Lubelskie",
-      "description": "Kraśnik – 6 grudnia 2026\n https://gdzienazlot.pl/lubelskie/moto-mikolaj-2026-krasnik/?utm_source=motohub",
-      "image": "https://gdzienazlot.pl/wp-content/uploads/2026/12/file_542.jpg",
-      "date": "2026-12-03T20:08:10.190000+00:00"
     }
   ]
 }
