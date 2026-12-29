@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-29T03:49:46.664339Z",
+  "updated": "2026-12-29T11:53:16.821836Z",
   "events": [
+    {
+      "title": "OGNISKO U JUNAKÓW",
+      "region": "Wielkopolskie",
+      "description": "Ognisko u Junaków w Sierakowie, 13 lutego 2027. Zimowa integracja w siedzibie klubu MKM Junak Międzychód przy ul. Poznańskiej 28. Początek o 18:00.\n h…",
+      "image": "https://gdzienazlot.pl/wp-content/uploads/2026/12/ognisko-u-junakow-sierakow-2027.jpg",
+      "date": "2026-12-29T11:25:36.947000+00:00"
+    },
     {
       "title": "MITING TRZEŹWYCH I ZDROWIEJĄCYCH MOTOCYKLISTÓW",
       "region": "Mazowieckie",
       "description": "Miting Trzeźwych i Zdrowiejących Motocyklistów, 18 stycznia 2027 o 18:00. Nowe miejsce: ul. Anny Walentynowicz 1A, Konstancin-Jeziorna.\n https://gdzie…",
       "image": "https://gdzienazlot.pl/wp-content/uploads/2026/12/miting-trzezwych-i-zdrowiejacych-motocyklistow-konstancin-jeziorna-2027.jpg",
       "date": "2026-12-28T21:18:11.892000+00:00"
-    },
-    {
-      "title": "JEDNODNIOWA PIELGRZYMKA MOTOCYKLOWA DO GIETRZWAŁDU",
-      "region": "Mazowieckie",
-      "description": "Pielgrzymka motocyklowa z Popowa Kościelnego do Gietrzwałdu, sobota 12 czerwca 2027. Zbiórka o 7:00, msza o 11:30, plan na 15 motocykli.\n https://gdzi…",
-      "image": "https://gdzienazlot.pl/wp-content/uploads/2026/12/jednodniowa-pielgrzymka-motocyklowa-do-gietrzwaldu-popowo-koscielne-2027.jpg",
-      "date": "2026-12-28T21:18:11.431000+00:00"
     }
   ]
 }
